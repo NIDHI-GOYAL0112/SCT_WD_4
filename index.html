@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-wrapper">
+    <div class="todo-card">
+      <h2>📝 To-Do App</h2>
+
+      <input type="text" id="taskInput" placeholder="Enter task">
+
+      <div class="date-time">
+        <input type="date" id="dateInput">
+        <input type="time" id="timeInput">
+      </div>
+
+      <button class="add-btn" onclick="addTask()">Add Task</button>
+
+      <div class="filters">
+        <button onclick="displayTasks('all')">All</button>
+        <button onclick="displayTasks('completed')">Completed</button>
+        <button onclick="displayTasks('pending')">Pending</button>
+      </div>
+
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
